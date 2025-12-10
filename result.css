@@ -1,0 +1,127 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #3d3c54;
+}
+
+.head-container{
+    display: flex;
+
+    gap: 20px;
+    align-items: center;
+    border-bottom: 1px solid white
+}
+.Knowledge{
+    width: 30px;
+    height: 30px;
+    font: arial;
+    padding-left: 30px;
+}
+.head-container h3{
+    color: aliceblue;
+    font-size: medium;
+}
+
+.quiz-container {
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+
+.quiz-card {
+    background: #2f2f46;
+    padding: 30px 40px;
+    color: white;
+    border-radius: 12px;
+    width: 350px;
+    text-align: center;
+}
+
+.subtitle {
+    margin-top: -10px;
+    color: #c7c7c7;
+    font-size: 14px;
+}
+
+
+
+.ring {
+    position: relative;
+    width: 140px;
+    height: 140px;
+    margin: 20px auto;
+}
+
+.ring svg {
+    transform: rotate(-90deg); 
+}
+
+circle {
+    fill: none;
+    stroke-width: 10;
+    r: 55;
+    cx: 70;
+    cy: 70;
+    stroke-linecap: round;
+}
+
+circle.bg {
+    stroke: #3f3f5a;
+}
+
+circle.progress {
+    stroke: #4da6ff;
+    stroke-dasharray: 345; 
+    stroke-dashoffset: 345; /* commence vide */
+    transition: 0.8s ease;
+}
+
+.percent {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 28px;
+    font-weight: bold;
+}
+
+
+.stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 20px 0;
+    font-size: 14px;
+
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-around;
+}
+.correct-number {
+    color: #4CAF50; 
+    font-weight: bold;
+}
+.incorrect-number {
+    color: #FF3B3B; 
+    font-weight: bold;
+}
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+}
+
+
+
+.restart {
+    background: #4a61f5;
+}
+
+.view {
+    background: #7c8cf5;
+}

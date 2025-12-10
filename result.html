@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="head">
+        <div class="head-container">
+        <img src="images/icon1.png" alt="Knowledge" class="Knowledge"> 
+        <h3> Knowledge Quiz</h3>
+        </div>
+    </section>
+<div class="quiz-container">
+
+    <div class="quiz-card">
+        <h2>Quiz Complete!</h2>
+        <p class="subtitle">Greate Job here show you did</p>
+
+        <div class="ring">
+            <svg width="140" height="140">
+                <circle class="bg" cx="70" cy="70" r="55" />
+                <circle class="progress" cx="70" cy="70" r="55" />
+            </svg>
+            <span id="percent"></span>
+        </div>
+
+        <div class="stats">
+
+            <div><strong>Correct Answer</strong><br><span class="correct-number" id="correct-number"></span></div>
+           <div><strong>Incorrect Answer</strong><br><span class="incorrect-number" id="incorrect-number"></span></div>
+            <div><strong>Completion Time</strong><br><span id="time"></span></div>
+            <div><strong>Total Question</strong><br><span id="total"></span></div>
+        </div>
+
+        <div class="buttons">
+            <button class="restart">Restart Quiz</button>
+            <button class="view">View Answers</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
